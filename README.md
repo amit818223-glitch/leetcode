@@ -19,4 +19,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0371-sum-of-two-integers](https://github.com/amit818223-glitch/leetcode/tree/master/0371-sum-of-two-integers) |
+## String
+|  |
+| ------- |
+| [0065-valid-number](https://github.com/amit818223-glitch/leetcode/tree/master/0065-valid-number) |
 <!---LeetCode Topics End-->
