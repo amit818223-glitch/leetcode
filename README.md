@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0275-h-index-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0275-h-index-ii) |
 | [0877-stone-game](https://github.com/amit818223-glitch/leetcode/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/amit818223-glitch/leetcode/tree/master/1406-stone-game-iii) |
 ## Binary Search
 |  |
 | ------- |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0371-sum-of-two-integers](https://github.com/amit818223-glitch/leetcode/tree/master/0371-sum-of-two-integers) |
 | [0877-stone-game](https://github.com/amit818223-glitch/leetcode/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/amit818223-glitch/leetcode/tree/master/1406-stone-game-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -29,8 +31,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/amit818223-glitch/leetcode/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/amit818223-glitch/leetcode/tree/master/1406-stone-game-iii) |
 ## Game Theory
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/amit818223-glitch/leetcode/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/amit818223-glitch/leetcode/tree/master/1406-stone-game-iii) |
+## Minimax
+|  |
+| ------- |
+| [1406-stone-game-iii](https://github.com/amit818223-glitch/leetcode/tree/master/1406-stone-game-iii) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [1406-stone-game-iii](https://github.com/amit818223-glitch/leetcode/tree/master/1406-stone-game-iii) |
 <!---LeetCode Topics End-->
