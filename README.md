@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0371-sum-of-two-integers](https://github.com/amit818223-glitch/leetcode/tree/master/0371-sum-of-two-integers) |
+| [1009-complement-of-base-10-integer](https://github.com/amit818223-glitch/leetcode/tree/master/1009-complement-of-base-10-integer) |
 ## String
 |  |
 | ------- |
