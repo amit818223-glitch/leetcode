@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/amit818223-glitch/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0275-h-index-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0275-h-index-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/amit818223-glitch/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0877-stone-game](https://github.com/amit818223-glitch/leetcode/tree/master/0877-stone-game) |
 | [1390-four-divisors](https://github.com/amit818223-glitch/leetcode/tree/master/1390-four-divisors) |
 | [1406-stone-game-iii](https://github.com/amit818223-glitch/leetcode/tree/master/1406-stone-game-iii) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/amit818223-glitch/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0275-h-index-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0275-h-index-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/amit818223-glitch/leetcode/tree/master/0349-intersection-of-two-arrays) |
 ## Math
 |  |
 | ------- |
@@ -71,11 +73,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0349-intersection-of-two-arrays](https://github.com/amit818223-glitch/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/amit818223-glitch/leetcode/tree/master/0389-find-the-difference) |
 | [3731-find-missing-elements](https://github.com/amit818223-glitch/leetcode/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
 | ------- |
+| [0349-intersection-of-two-arrays](https://github.com/amit818223-glitch/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/amit818223-glitch/leetcode/tree/master/0389-find-the-difference) |
 | [3536-maximum-product-of-two-digits](https://github.com/amit818223-glitch/leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/amit818223-glitch/leetcode/tree/master/3731-find-missing-elements) |
@@ -116,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/amit818223-glitch/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0349-intersection-of-two-arrays](https://github.com/amit818223-glitch/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/amit818223-glitch/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Recursion
 |  |
