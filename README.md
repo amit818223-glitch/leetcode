@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/amit818223-glitch/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/amit818223-glitch/leetcode/tree/master/0389-find-the-difference) |
 | [0520-detect-capital](https://github.com/amit818223-glitch/leetcode/tree/master/0520-detect-capital) |
+| [1796-second-largest-digit-in-a-string](https://github.com/amit818223-glitch/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/amit818223-glitch/leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/amit818223-glitch/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/amit818223-glitch/leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/amit818223-glitch/leetcode/tree/master/0389-find-the-difference) |
 | [1331-rank-transform-of-an-array](https://github.com/amit818223-glitch/leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1386-cinema-seat-allocation](https://github.com/amit818223-glitch/leetcode/tree/master/1386-cinema-seat-allocation) |
+| [1796-second-largest-digit-in-a-string](https://github.com/amit818223-glitch/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2540-minimum-common-value](https://github.com/amit818223-glitch/leetcode/tree/master/2540-minimum-common-value) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/amit818223-glitch/leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/amit818223-glitch/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
