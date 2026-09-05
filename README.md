@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/amit818223-glitch/leetcode/tree/master/0031-next-permutation) |
 | [0048-rotate-image](https://github.com/amit818223-glitch/leetcode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/amit818223-glitch/leetcode/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/amit818223-glitch/leetcode/tree/master/0054-spiral-matrix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/amit818223-glitch/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/amit818223-glitch/leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -320,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/amit818223-glitch/leetcode/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/amit818223-glitch/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2553-separate-the-digits-in-an-array](https://github.com/amit818223-glitch/leetcode/tree/master/2553-separate-the-digits-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/amit818223-glitch/leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -435,4 +437,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/amit818223-glitch/leetcode/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/amit818223-glitch/leetcode/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
