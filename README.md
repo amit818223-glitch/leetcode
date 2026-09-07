@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/amit818223-glitch/leetcode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/amit818223-glitch/leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/amit818223-glitch/leetcode/tree/master/0204-count-primes) |
+| [0264-ugly-number-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0264-ugly-number-ii) |
 | [0371-sum-of-two-integers](https://github.com/amit818223-glitch/leetcode/tree/master/0371-sum-of-two-integers) |
 | [0486-predict-the-winner](https://github.com/amit818223-glitch/leetcode/tree/master/0486-predict-the-winner) |
 | [0507-perfect-number](https://github.com/amit818223-glitch/leetcode/tree/master/0507-perfect-number) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/amit818223-glitch/leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/amit818223-glitch/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0264-ugly-number-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0264-ugly-number-ii) |
 | [0338-counting-bits](https://github.com/amit818223-glitch/leetcode/tree/master/0338-counting-bits) |
 | [0486-predict-the-winner](https://github.com/amit818223-glitch/leetcode/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/amit818223-glitch/leetcode/tree/master/0509-fibonacci-number) |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/amit818223-glitch/leetcode/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/amit818223-glitch/leetcode/tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0264-ugly-number-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/amit818223-glitch/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/amit818223-glitch/leetcode/tree/master/0387-first-unique-character-in-a-string) |
@@ -438,4 +441,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/amit818223-glitch/leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/amit818223-glitch/leetcode/tree/master/0054-spiral-matrix) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0264-ugly-number-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0264-ugly-number-ii) |
 <!---LeetCode Topics End-->
