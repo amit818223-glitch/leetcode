@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/amit818223-glitch/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/amit818223-glitch/leetcode/tree/master/0389-find-the-difference) |
 | [0520-detect-capital](https://github.com/amit818223-glitch/leetcode/tree/master/0520-detect-capital) |
+| [1433-check-if-a-string-can-break-another-string](https://github.com/amit818223-glitch/leetcode/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/amit818223-glitch/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1903-largest-odd-number-in-string](https://github.com/amit818223-glitch/leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/amit818223-glitch/leetcode/tree/master/1927-sum-game) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/amit818223-glitch/leetcode/tree/master/0389-find-the-difference) |
 | [1331-rank-transform-of-an-array](https://github.com/amit818223-glitch/leetcode/tree/master/1331-rank-transform-of-an-array) |
+| [1433-check-if-a-string-can-break-another-string](https://github.com/amit818223-glitch/leetcode/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/amit818223-glitch/leetcode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/amit818223-glitch/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3536-maximum-product-of-two-digits](https://github.com/amit818223-glitch/leetcode/tree/master/3536-maximum-product-of-two-digits) |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [1386-cinema-seat-allocation](https://github.com/amit818223-glitch/leetcode/tree/master/1386-cinema-seat-allocation) |
+| [1433-check-if-a-string-can-break-another-string](https://github.com/amit818223-glitch/leetcode/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1903-largest-odd-number-in-string](https://github.com/amit818223-glitch/leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/amit818223-glitch/leetcode/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/amit818223-glitch/leetcode/tree/master/2029-stone-game-ix) |
