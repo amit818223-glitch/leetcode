@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/amit818223-glitch/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/amit818223-glitch/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/amit818223-glitch/leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/amit818223-glitch/leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/amit818223-glitch/leetcode/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0229-majority-element-ii) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/amit818223-glitch/leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/amit818223-glitch/leetcode/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/amit818223-glitch/leetcode/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/amit818223-glitch/leetcode/tree/master/0242-valid-anagram) |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/amit818223-glitch/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/amit818223-glitch/leetcode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/amit818223-glitch/leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -388,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/amit818223-glitch/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/amit818223-glitch/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [2029-stone-game-ix](https://github.com/amit818223-glitch/leetcode/tree/master/2029-stone-game-ix) |
@@ -396,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/amit818223-glitch/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0229-majority-element-ii) |
 ## Linked List
 |  |
@@ -414,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/amit818223-glitch/leetcode/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/amit818223-glitch/leetcode/tree/master/0169-majority-element) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/amit818223-glitch/leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 ## Binary Indexed Tree
 |  |
