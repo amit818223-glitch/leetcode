@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0315-count-of-smaller-numbers-after-self](https://github.com/amit818223-glitch/leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0349-intersection-of-two-arrays](https://github.com/amit818223-glitch/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0633-sum-of-square-numbers](https://github.com/amit818223-glitch/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [2540-minimum-common-value](https://github.com/amit818223-glitch/leetcode/tree/master/2540-minimum-common-value) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/amit818223-glitch/leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 ## Math
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/amit818223-glitch/leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/amit818223-glitch/leetcode/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/amit818223-glitch/leetcode/tree/master/0523-continuous-subarray-sum) |
+| [0633-sum-of-square-numbers](https://github.com/amit818223-glitch/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0877-stone-game](https://github.com/amit818223-glitch/leetcode/tree/master/0877-stone-game) |
 | [1037-valid-boomerang](https://github.com/amit818223-glitch/leetcode/tree/master/1037-valid-boomerang) |
 | [1140-stone-game-ii](https://github.com/amit818223-glitch/leetcode/tree/master/1140-stone-game-ii) |
@@ -277,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/amit818223-glitch/leetcode/tree/master/0189-rotate-array) |
 | [0349-intersection-of-two-arrays](https://github.com/amit818223-glitch/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0633-sum-of-square-numbers](https://github.com/amit818223-glitch/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/amit818223-glitch/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2540-minimum-common-value](https://github.com/amit818223-glitch/leetcode/tree/master/2540-minimum-common-value) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/amit818223-glitch/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
