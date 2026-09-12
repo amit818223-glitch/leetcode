@@ -1,27 +1,17 @@
 class Solution {
 public:
     vector<int> majorityElement(vector<int>& nums) {
-        sort(nums.begin(), nums.end());
-
-        vector<int> ME;
-        int n = nums.size();
-
-        int i = 0;
-
-        while (i < n) {
-            int cnt = 1;
-
-            while (i + cnt < n && nums[i] == nums[i + cnt]) {
-                cnt++;
-            }
-
-            if (cnt > n / 3) {
-                ME.push_back(nums[i]);
-            }
-
-            i += cnt;
+        map<int,int>mp;
+        vector<int>ans;
+        int n=nums.size();
+        for(int i=0;i<n;i++){
+            mp[nums[i]]++;
         }
-
-        return ME;
+        for(auto it:mp){
+            if(it.second>n/3){
+                ans.push_back(it.first);
+            }
+        }
+        return ans;
     }
 };
