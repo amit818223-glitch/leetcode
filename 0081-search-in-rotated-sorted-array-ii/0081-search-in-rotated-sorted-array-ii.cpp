@@ -1,8 +1,13 @@
 class Solution {
 public:
     bool search(vector<int>& nums, int target) {
-        auto it=find(nums.begin(),nums.end(),target);
-        if(it !=nums.end()){
+        map<int,int>mp;
+        
+        int n=nums.size();
+        for(int i=0;i<n;i++){
+            mp[nums[i]]++;
+        }
+        if(mp[target]>=1){
             return true;
         }
         else{
