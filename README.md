@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0137-single-number-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0137-single-number-ii) |
 | [0190-reverse-bits](https://github.com/amit818223-glitch/leetcode/tree/master/0190-reverse-bits) |
+| [0191-number-of-1-bits](https://github.com/amit818223-glitch/leetcode/tree/master/0191-number-of-1-bits) |
 | [0338-counting-bits](https://github.com/amit818223-glitch/leetcode/tree/master/0338-counting-bits) |
 | [0371-sum-of-two-integers](https://github.com/amit818223-glitch/leetcode/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/amit818223-glitch/leetcode/tree/master/0389-find-the-difference) |
@@ -433,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/amit818223-glitch/leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/amit818223-glitch/leetcode/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/amit818223-glitch/leetcode/tree/master/0190-reverse-bits) |
+| [0191-number-of-1-bits](https://github.com/amit818223-glitch/leetcode/tree/master/0191-number-of-1-bits) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/amit818223-glitch/leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 ## Binary Indexed Tree
 |  |
