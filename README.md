@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1390-four-divisors](https://github.com/amit818223-glitch/leetcode/tree/master/1390-four-divisors) |
 | [1406-stone-game-iii](https://github.com/amit818223-glitch/leetcode/tree/master/1406-stone-game-iii) |
 | [1872-stone-game-viii](https://github.com/amit818223-glitch/leetcode/tree/master/1872-stone-game-viii) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/amit818223-glitch/leetcode/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/amit818223-glitch/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/amit818223-glitch/leetcode/tree/master/2029-stone-game-ix) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/amit818223-glitch/leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/amit818223-glitch/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1331-rank-transform-of-an-array](https://github.com/amit818223-glitch/leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/amit818223-glitch/leetcode/tree/master/1433-check-if-a-string-can-break-another-string) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/amit818223-glitch/leetcode/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/amit818223-glitch/leetcode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/amit818223-glitch/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3536-maximum-product-of-two-digits](https://github.com/amit818223-glitch/leetcode/tree/master/3536-maximum-product-of-two-digits) |
@@ -500,4 +502,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/amit818223-glitch/leetcode/tree/master/0347-top-k-frequent-elements) |
+## Quicksort
+|  |
+| ------- |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/amit818223-glitch/leetcode/tree/master/1913-maximum-product-difference-between-two-pairs) |
 <!---LeetCode Topics End-->
