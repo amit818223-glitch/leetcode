@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/amit818223-glitch/leetcode/tree/master/0486-predict-the-winner) |
 | [0523-continuous-subarray-sum](https://github.com/amit818223-glitch/leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/amit818223-glitch/leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0740-delete-and-earn](https://github.com/amit818223-glitch/leetcode/tree/master/0740-delete-and-earn) |
 | [0877-stone-game](https://github.com/amit818223-glitch/leetcode/tree/master/0877-stone-game) |
 | [1037-valid-boomerang](https://github.com/amit818223-glitch/leetcode/tree/master/1037-valid-boomerang) |
 | [1140-stone-game-ii](https://github.com/amit818223-glitch/leetcode/tree/master/1140-stone-game-ii) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/amit818223-glitch/leetcode/tree/master/0338-counting-bits) |
 | [0486-predict-the-winner](https://github.com/amit818223-glitch/leetcode/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/amit818223-glitch/leetcode/tree/master/0509-fibonacci-number) |
+| [0740-delete-and-earn](https://github.com/amit818223-glitch/leetcode/tree/master/0740-delete-and-earn) |
 | [0877-stone-game](https://github.com/amit818223-glitch/leetcode/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/amit818223-glitch/leetcode/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/amit818223-glitch/leetcode/tree/master/1406-stone-game-iii) |
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/amit818223-glitch/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0523-continuous-subarray-sum](https://github.com/amit818223-glitch/leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/amit818223-glitch/leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0740-delete-and-earn](https://github.com/amit818223-glitch/leetcode/tree/master/0740-delete-and-earn) |
 | [1331-rank-transform-of-an-array](https://github.com/amit818223-glitch/leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1386-cinema-seat-allocation](https://github.com/amit818223-glitch/leetcode/tree/master/1386-cinema-seat-allocation) |
 | [1796-second-largest-digit-in-a-string](https://github.com/amit818223-glitch/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
