@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/amit818223-glitch/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/amit818223-glitch/leetcode/tree/master/0389-find-the-difference) |
 | [0520-detect-capital](https://github.com/amit818223-glitch/leetcode/tree/master/0520-detect-capital) |
+| [1234-replace-the-substring-for-balanced-string](https://github.com/amit818223-glitch/leetcode/tree/master/1234-replace-the-substring-for-balanced-string) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/amit818223-glitch/leetcode/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/amit818223-glitch/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1903-largest-odd-number-in-string](https://github.com/amit818223-glitch/leetcode/tree/master/1903-largest-odd-number-in-string) |
@@ -410,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [1234-replace-the-substring-for-balanced-string](https://github.com/amit818223-glitch/leetcode/tree/master/1234-replace-the-substring-for-balanced-string) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/amit818223-glitch/leetcode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/amit818223-glitch/leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 ## Stack
