@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/amit818223-glitch/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/amit818223-glitch/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0410-split-array-largest-sum](https://github.com/amit818223-glitch/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/amit818223-glitch/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0486-predict-the-winner](https://github.com/amit818223-glitch/leetcode/tree/master/0486-predict-the-winner) |
 | [0523-continuous-subarray-sum](https://github.com/amit818223-glitch/leetcode/tree/master/0523-continuous-subarray-sum) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/amit818223-glitch/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0400-nth-digit](https://github.com/amit818223-glitch/leetcode/tree/master/0400-nth-digit) |
+| [0410-split-array-largest-sum](https://github.com/amit818223-glitch/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/amit818223-glitch/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0633-sum-of-square-numbers](https://github.com/amit818223-glitch/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0875-koko-eating-bananas](https://github.com/amit818223-glitch/leetcode/tree/master/0875-koko-eating-bananas) |
@@ -198,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/amit818223-glitch/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0264-ugly-number-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0264-ugly-number-ii) |
 | [0338-counting-bits](https://github.com/amit818223-glitch/leetcode/tree/master/0338-counting-bits) |
+| [0410-split-array-largest-sum](https://github.com/amit818223-glitch/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0486-predict-the-winner](https://github.com/amit818223-glitch/leetcode/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/amit818223-glitch/leetcode/tree/master/0509-fibonacci-number) |
 | [0740-delete-and-earn](https://github.com/amit818223-glitch/leetcode/tree/master/0740-delete-and-earn) |
@@ -371,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0179-largest-number](https://github.com/amit818223-glitch/leetcode/tree/master/0179-largest-number) |
+| [0410-split-array-largest-sum](https://github.com/amit818223-glitch/leetcode/tree/master/0410-split-array-largest-sum) |
 | [1029-two-city-scheduling](https://github.com/amit818223-glitch/leetcode/tree/master/1029-two-city-scheduling) |
 | [1386-cinema-seat-allocation](https://github.com/amit818223-glitch/leetcode/tree/master/1386-cinema-seat-allocation) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/amit818223-glitch/leetcode/tree/master/1433-check-if-a-string-can-break-another-string) |
@@ -391,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/amit818223-glitch/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0523-continuous-subarray-sum](https://github.com/amit818223-glitch/leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/amit818223-glitch/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1140-stone-game-ii](https://github.com/amit818223-glitch/leetcode/tree/master/1140-stone-game-ii) |
