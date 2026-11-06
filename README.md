@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2350-shortest-impossible-sequence-of-rolls](https://github.com/amit818223-glitch/leetcode/tree/master/2350-shortest-impossible-sequence-of-rolls) |
 | [2540-minimum-common-value](https://github.com/amit818223-glitch/leetcode/tree/master/2540-minimum-common-value) |
 | [2553-separate-the-digits-in-an-array](https://github.com/amit818223-glitch/leetcode/tree/master/2553-separate-the-digits-in-an-array) |
+| [2643-row-with-maximum-ones](https://github.com/amit818223-glitch/leetcode/tree/master/2643-row-with-maximum-ones) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/amit818223-glitch/leetcode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/amit818223-glitch/leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/amit818223-glitch/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -565,6 +566,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/amit818223-glitch/leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/amit818223-glitch/leetcode/tree/master/0054-spiral-matrix) |
 | [1254-number-of-closed-islands](https://github.com/amit818223-glitch/leetcode/tree/master/1254-number-of-closed-islands) |
+| [2643-row-with-maximum-ones](https://github.com/amit818223-glitch/leetcode/tree/master/2643-row-with-maximum-ones) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
