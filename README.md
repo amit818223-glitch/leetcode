@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/amit818223-glitch/leetcode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/amit818223-glitch/leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/amit818223-glitch/leetcode/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/amit818223-glitch/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/amit818223-glitch/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -266,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/amit818223-glitch/leetcode/tree/master/0001-two-sum) |
+| [0073-set-matrix-zeroes](https://github.com/amit818223-glitch/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/amit818223-glitch/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/amit818223-glitch/leetcode/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/amit818223-glitch/leetcode/tree/master/0205-isomorphic-strings) |
@@ -625,6 +627,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/amit818223-glitch/leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/amit818223-glitch/leetcode/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/amit818223-glitch/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/amit818223-glitch/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [1254-number-of-closed-islands](https://github.com/amit818223-glitch/leetcode/tree/master/1254-number-of-closed-islands) |
