@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/amit818223-glitch/leetcode/tree/master/0048-rotate-image) |
+| [0067-add-binary](https://github.com/amit818223-glitch/leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/amit818223-glitch/leetcode/tree/master/0069-sqrtx) |
 | [0168-excel-sheet-column-title](https://github.com/amit818223-glitch/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/amit818223-glitch/leetcode/tree/master/0189-rotate-array) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/amit818223-glitch/leetcode/tree/master/0067-add-binary) |
 | [0137-single-number-ii](https://github.com/amit818223-glitch/leetcode/tree/master/0137-single-number-ii) |
 | [0190-reverse-bits](https://github.com/amit818223-glitch/leetcode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/amit818223-glitch/leetcode/tree/master/0191-number-of-1-bits) |
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/amit818223-glitch/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0065-valid-number](https://github.com/amit818223-glitch/leetcode/tree/master/0065-valid-number) |
+| [0067-add-binary](https://github.com/amit818223-glitch/leetcode/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/amit818223-glitch/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0179-largest-number](https://github.com/amit818223-glitch/leetcode/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/amit818223-glitch/leetcode/tree/master/0205-isomorphic-strings) |
@@ -489,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/amit818223-glitch/leetcode/tree/master/0054-spiral-matrix) |
+| [0067-add-binary](https://github.com/amit818223-glitch/leetcode/tree/master/0067-add-binary) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/amit818223-glitch/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2390-removing-stars-from-a-string](https://github.com/amit818223-glitch/leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [2553-separate-the-digits-in-an-array](https://github.com/amit818223-glitch/leetcode/tree/master/2553-separate-the-digits-in-an-array) |
